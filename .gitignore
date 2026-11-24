@@ -52,3 +52,9 @@ jspm_packages/
 dist/
 !dist/package.json
 !dist/README.md
+
+# macOS Finder metadata
+.DS_Store
+
+# Source maps (not shipped)
+*.js.map
